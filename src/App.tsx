@@ -2,9 +2,9 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { assetRoot, getLayers, sheetImage, sprites, type Layer, type Stage } from './artwork'
 
 const message = [
-  'Waktu boleh saja terus beranjak, merenggut angka demi angka dalam usiamu, semesta lebih tau bagaimana perjuanganmu, air matapun mengerti seberapa berat dan seberapa Bahagia dirimu, engkau adalah penulis yang mahir dalam perjalanan yang tak singkat ini, tak semua orang tahu berapa kali dirimu harus merangkai ulang hatimu agar tetap utuh hingga hari ini.',
-  'Selamat membuka lembaran baru. angka usiamu memamng bertambah, namun ketangguhanmu dalam melewati badai jauh lebih layak dirayakan, semoga harapanmu pada tahun ini perlahan menemukan jalannya menuju nyata, dan semesta senantiasa menghadiahkan ketenangan di setiap langkahmu.',
-  'Tetap Bertahan Hidup Demi Hal-Hal kecil yang menimbulkan senyum pada dirimu.',
+  'Waktu boleh saja terus beranjak, merenggut angka demi angka dalam usiamu, semesta lebih tahu bagaimana perjuanganmu, air mata pun mengerti seberapa berat dan seberapa bahagia dirimu, engkau adalah penulis yang mahir dalam perjalanan yang tak singkat ini, tak semua orang tahu berapa kali dirimu harus merangkai ulang hatimu agar tetap utuh hingga hari ini.',
+  'Selamat membuka lembaran baru. Angka usiamu memang bertambah, namun ketangguhanmu dalam melewati badai jauh lebih layak dirayakan, semoga harapanmu pada tahun ini perlahan menemukan jalannya menuju nyata, dan semesta senantiasa menghadiahkan ketenangan di setiap langkahmu.',
+  'Tetap bertahan hidup demi hal-hal kecil yang menimbulkan senyum pada dirimu.',
 ]
 
 const mask = (file: string) => `url("${assetRoot}${file}")`
