@@ -90,7 +90,7 @@ function Letter({ headingRef, onNext }: { headingRef: React.Ref<HTMLHeadingEleme
   )
 }
 
-function ThankYou({ headingRef }: { headingRef: React.Ref<HTMLHeadingElement> }) {
+function ThankYou({ headingRef, onReplay }: { headingRef: React.Ref<HTMLHeadingElement>; onReplay: () => void }) {
   return (
     <section aria-labelledby="thank-you-title" className="relative grid min-h-dvh place-items-center overflow-clip motion-safe:animate-[appear_300ms_ease-in-out]">
       <h1 ref={headingRef} tabIndex={-1} id="thank-you-title" className="sr-only">Thank you!</h1>
@@ -102,6 +102,10 @@ function ThankYou({ headingRef }: { headingRef: React.Ref<HTMLHeadingElement> })
           <ArtImage sprite={sprites.crossing} />
         </div>
       </div>
+      <button type="button" onClick={onReplay}
+        className="absolute bottom-[8%] z-10 min-h-11 rounded-full border border-[#fff0dc]/60 px-6 font-['Outfit',sans-serif] text-sm tracking-wide transition-colors hover:bg-[#fff0dc]/10 focus-visible:outline-2 focus-visible:outline-offset-4">
+        Replay
+      </button>
     </section>
   )
 }
@@ -132,7 +136,7 @@ export default function App() {
 
   return (
     <main className="min-h-dvh overflow-x-clip bg-[#301719] text-[#fff0dc]">
-      {stage === 'thanks' ? <ThankYou headingRef={thankYouHeading} /> : (
+      {stage === 'thanks' ? <ThankYou headingRef={thankYouHeading} onReplay={() => setStage('envelope')} /> : (
         <section aria-labelledby="birthday-title"
           className="relative mx-auto min-h-[max(100svh,118vw)] w-full overflow-clip sm:min-h-dvh sm:max-w-[min(720px,74svh)] [container-type:inline-size]">
           <h1 id="birthday-title" className="sr-only">Happy Birthday</h1>
