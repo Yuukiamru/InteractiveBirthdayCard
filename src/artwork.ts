@@ -8,7 +8,7 @@ type Sprite = {
   innerSize?: readonly [number, number]
 }
 
-export const assetRoot = '/assets/'
+export const assetRoot = `${import.meta.env.BASE_URL}assets/`
 export const sheetImage = '91023d721a2cae3c.png'
 export const sprites = {
   banner: { image: '0884296b0012d365.png', mask: '181c18ce5c42dc1f.svg', inset: '0 .25% .43% .06%' },
